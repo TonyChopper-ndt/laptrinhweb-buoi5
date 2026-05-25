@@ -1,0 +1,57 @@
+@model IEnumerable<laptrinhweb_buoi5.Models.Book>
+
+@{
+    ViewData["Title"] = "Books";
+    var categories = ViewBag.Categories as IEnumerable<laptrinhweb_buoi5.Models.Category> ?? Enumerable.Empty<laptrinhweb_buoi5.Models.Category>();
+}
+
+<div class="row">
+    <div class="col-md-2">
+        <h2>Ch&#7911; &#273;&#7873;</h2>
+        <ul>
+            @foreach (var category in categories)
+            {
+                <li>
+                    <a asp-action="Index" asp-route-categoryId="@category.CategoryId">
+                        @category.CategoryName (@(category.Books?.Count ?? 0))
+                    </a>
+                </li>
+            }
+        </ul>
+    </div>
+
+    <div class="col-md-10">
+        <h3>Th&#234;m m&#7899;i</h3>
+        <p>
+            <a asp-action="Create">Create New</a>
+        </p>
+
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <strong>@item.BookName</strong>
+                            <a asp-action="Edit" asp-route-id="@item.BookId" class="float-end">Edit</a>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>T&#225;c gi&#7843;:</strong> @item.Author</p>
+                            <p><strong>Th&#7875; lo&#7841;i:</strong> @item.Category?.CategoryName</p>
+                            @if (!string.IsNullOrEmpty(item.ImageUrl))
+                            {
+                                <div class="text-center">
+                                    <img src="@item.ImageUrl" alt="@item.BookName" style="height: 140px; max-width: 100%;" />
+                                </div>
+                            }
+                        </div>
+                        <div class="card-footer text-end">
+                            <a asp-action="Details" asp-route-id="@item.BookId" class="btn btn-sm btn-light border">Chi ti&#7871;t</a>
+                            <a asp-action="Delete" asp-route-id="@item.BookId" class="btn btn-sm btn-success">X&#243;a</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

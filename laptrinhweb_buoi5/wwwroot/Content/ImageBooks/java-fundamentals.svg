@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="340" viewBox="0 0 240 340">
+  <rect width="240" height="340" fill="#202020"/>
+  <rect x="18" y="18" width="204" height="304" fill="#2f2f2f" stroke="#e9553f" stroke-width="4"/>
+  <text x="120" y="82" text-anchor="middle" font-family="Arial" font-size="23" fill="#ffffff">Core Java</text>
+  <text x="120" y="128" text-anchor="middle" font-family="Arial" font-size="21" fill="#ffffff">Fundamentals</text>
+  <text x="120" y="207" text-anchor="middle" font-family="Arial" font-size="56" font-weight="700" fill="#e9553f">JAVA</text>
+  <text x="120" y="282" text-anchor="middle" font-family="Arial" font-size="15" fill="#ffffff">Cay S. Horstmann</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="340" viewBox="0 0 240 340">
+  <rect width="240" height="340" fill="#172b4d"/>
+  <rect x="18" y="18" width="204" height="304" fill="#234a8a" stroke="#f2c84b" stroke-width="4"/>
+  <text x="120" y="82" text-anchor="middle" font-family="Arial" font-size="28" fill="#ffffff">LAP TRINH</text>
+  <text x="120" y="145" text-anchor="middle" font-family="Arial" font-size="72" font-weight="700" fill="#f2c84b">C</text>
+  <text x="120" y="232" text-anchor="middle" font-family="Arial" font-size="18" fill="#ffffff">co ban den nang cao</text>
+  <text x="120" y="292" text-anchor="middle" font-family="Arial" font-size="15" fill="#ffffff">LY XUAN VIET</text>
+</svg>

@@ -1,0 +1,37 @@
+@model laptrinhweb_buoi5.Models.Book
+
+@{
+    ViewData["Title"] = "Book Details";
+}
+
+<div class="row">
+    <div class="col-md-2">
+        <h2>Ch&#7911; &#273;&#7873;</h2>
+        <ul>
+            <li>@Model.Category?.CategoryName</li>
+        </ul>
+    </div>
+
+    <div class="col-md-10">
+        <h4>TH&#212;NG TIN CHI TI&#7870;T S&#193;CH</h4>
+        <div class="row mt-4">
+            <div class="col-md-4 text-center">
+                @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                {
+                    <img src="@Model.ImageUrl" alt="@Model.BookName" class="img-fluid" style="max-height: 330px;" />
+                }
+                else
+                {
+                    <div class="border text-center p-5 text-muted">No image</div>
+                }
+            </div>
+            <div class="col-md-8">
+                <p><strong class="text-danger">T&#234;n s&#225;ch: @Model.BookName</strong></p>
+                <p><strong>T&#225;c gi&#7843;:</strong> @Model.Author</p>
+                <p><strong>M&#244; t&#7843;:</strong> @Model.Description</p>
+                <p><strong>Gi&#225; b&#225;n:</strong> <span class="text-danger fw-bold">@Model.Price.ToString("N0") VN&#272;</span></p>
+                <a asp-action="Index" class="btn btn-primary">&#272;&#7863;t mua</a>
+            </div>
+        </div>
+    </div>
+</div>

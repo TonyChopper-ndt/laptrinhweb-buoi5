@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="340" viewBox="0 0 240 340">
+  <rect width="240" height="340" fill="#20b8d9"/>
+  <rect x="18" y="18" width="204" height="304" fill="#21c2e6" stroke="#ffffff" stroke-width="4"/>
+  <text x="120" y="72" text-anchor="middle" font-family="Arial" font-size="28" fill="#ffffff">nguyen nhat anh</text>
+  <text x="120" y="152" text-anchor="middle" font-family="Arial" font-size="24" fill="#ffffff">cho toi xin</text>
+  <text x="120" y="190" text-anchor="middle" font-family="Arial" font-size="24" fill="#ffffff">mot ve di</text>
+  <text x="120" y="228" text-anchor="middle" font-family="Arial" font-size="24" fill="#ffffff">tuoi tho</text>
+  <polygon points="72,95 168,95 144,118 96,118" fill="#ffffff" opacity="0.9"/>
+</svg>
